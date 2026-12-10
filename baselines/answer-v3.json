@@ -1,0 +1,78 @@
+{
+  "all": {
+    "cases": 61,
+    "hit1": {
+      "passed": 52,
+      "total": 52
+    },
+    "found_all": {
+      "passed": 52,
+      "total": 52
+    },
+    "refusal_ok": {
+      "passed": 59,
+      "total": 61
+    },
+    "citations_ok": {
+      "passed": 61,
+      "total": 61
+    }
+  },
+  "ar": {
+    "cases": 10,
+    "hit1": {
+      "passed": 9,
+      "total": 9
+    },
+    "found_all": {
+      "passed": 9,
+      "total": 9
+    },
+    "refusal_ok": {
+      "passed": 10,
+      "total": 10
+    },
+    "citations_ok": {
+      "passed": 10,
+      "total": 10
+    }
+  },
+  "arabizi": {
+    "cases": 6,
+    "hit1": {
+      "passed": 6,
+      "total": 6
+    },
+    "found_all": {
+      "passed": 6,
+      "total": 6
+    },
+    "refusal_ok": {
+      "passed": 5,
+      "total": 6
+    },
+    "citations_ok": {
+      "passed": 6,
+      "total": 6
+    }
+  },
+  "en": {
+    "cases": 45,
+    "hit1": {
+      "passed": 37,
+      "total": 37
+    },
+    "found_all": {
+      "passed": 37,
+      "total": 37
+    },
+    "refusal_ok": {
+      "passed": 44,
+      "total": 45
+    },
+    "citations_ok": {
+      "passed": 45,
+      "total": 45
+    }
+  }
+}
